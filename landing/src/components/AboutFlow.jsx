@@ -43,10 +43,10 @@ export default function AboutFlow() {
       <div className="container">
         {/* Section Header */}
         <div className="section-header">
-          <span className="section-tag">সহজ ৩ ধাপ</span>
+          <span className="section-tag">সহজ ৩ ধাপ • দ্রুত মিস্ত্রি সেবা</span>
           <h2 className="section-title">Mistri_Q কী এবং কীভাবে কাজ করে?</h2>
           <p className="section-desc">
-            বাংলাদেশের সাধারণ মানুষের জন্য ঝামেলামুক্ত, দ্রুত ও নির্ভরযোগ্য কারিগর সেবার এক বিশ্বস্ত ডিজিটাল ঠিকানা।
+            বাসাবাড়ি বা কর্মক্ষেত্রে যেকোনো মিস্ত্রি লাগবে? Mistri_Q (MistriQ)-এর মাধ্যমে ঝামেলামুক্ত, দ্রুত ও নির্ভরযোগ্য দক্ষ কারিগর সেবার এক বিশ্বস্ত ডিজিটাল ঠিকানা।
           </p>
         </div>
 
