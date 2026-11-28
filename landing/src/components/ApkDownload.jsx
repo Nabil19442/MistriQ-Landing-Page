@@ -24,11 +24,12 @@ export default function ApkDownload() {
 
             <div className="apk-download-cta">
               <a 
-                href="/Mistri_Q.apk" 
-                download="Mistri_Q_v1.0.apk" 
+                href="https://github.com/jahmed9832/Mistri_Q/releases/latest/download/Mistri_Q.apk" 
                 className="btn btn-white"
                 id="download-apk-btn"
                 aria-label="Mistri_Q APK ডাউনলোড করুন"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 <Download size={22} color="var(--color-deep-green)" aria-hidden="true" />
                 <span>Mistri_Q APK ডাউনলোড করুন (ফ্রি)</span>
@@ -36,7 +37,7 @@ export default function ApkDownload() {
 
               <div className="apk-file-meta">
                 <Smartphone size={14} aria-hidden="true" />
-                <span>Android 6.0+ সমর্থিত • নিরাপদ ও সুরক্ষিত • ফাইল সাইজ: ~৭২ MB</span>
+                <span>Android 6.0+ সমর্থিত • নিরাপদ ও সুরক্ষিত • সর্বদা লেটেস্ট অফিশিয়াল রিলিজ</span>
               </div>
             </div>
 

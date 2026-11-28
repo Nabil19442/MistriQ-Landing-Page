@@ -2,25 +2,17 @@
   "buildCommand": "cd landing && npm run build",
   "outputDirectory": "landing/dist",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/Mistri_Q.apk",
+      "destination": "https://github.com/jahmed9832/Mistri_Q/releases/latest/download/Mistri_Q.apk",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
       "destination": "/"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/Mistri_Q.apk",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/vnd.android.package-archive"
-        },
-        {
-          "key": "Content-Disposition",
-          "value": "attachment; filename=\"Mistri_Q.apk\""
-        }
-      ]
     }
   ]
 }
