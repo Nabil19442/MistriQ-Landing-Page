@@ -5,4 +5,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://mistriq-landing-page.vercel.app/sitemap.xml
+Sitemap: https://mistriq-ten.vercel.app/sitemap.xml
